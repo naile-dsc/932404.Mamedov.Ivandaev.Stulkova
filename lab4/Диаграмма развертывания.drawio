@@ -1,0 +1,98 @@
+<mxfile host="app.diagrams.net" pageGroups="1">
+  <diagram name="4.3 Диаграмма развёртывания" id="mxF0D2wHP_Q9jl90bQbV">
+    <mxGraphModel dx="1093" dy="1152" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="650" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="d-atm" parent="1" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=cube;size=14;direction=south;darkOpacity=0;darkOpacity2=0;align=left;verticalAlign=top;spacingTop=8;spacingLeft=10;fontStyle=1;" value="«device»&lt;br&gt;&lt;b&gt;Терминал банкомата&lt;/b&gt;" vertex="1">
+          <mxGeometry height="545" width="650" x="20" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="d-runtime" parent="d-atm" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=cube;size=14;direction=south;darkOpacity=0;darkOpacity2=0;align=left;verticalAlign=top;spacingTop=8;spacingLeft=10;fontStyle=1;" value="«executionEnvironment»&lt;br&gt;&lt;b&gt;.NET 8 Runtime&lt;/b&gt;" vertex="1">
+          <mxGeometry height="315" width="600" x="25" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="d-a1" parent="d-runtime" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=note;size=14;" value="Atm.Composition.dll" vertex="1">
+          <mxGeometry height="52" width="260" x="25" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="d-a2" parent="d-runtime" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=note;size=14;" value="Atm.Presentation.dll" vertex="1">
+          <mxGeometry height="52" width="260" x="310" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="d-a3" parent="d-runtime" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=note;size=14;" value="Atm.Application.dll" vertex="1">
+          <mxGeometry height="52" width="260" x="25" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="d-a4" parent="d-runtime" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=note;size=14;" value="Atm.Domain.dll" vertex="1">
+          <mxGeometry height="52" width="260" x="310" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="d-a5" parent="d-runtime" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=note;size=14;" value="Atm.Infrastructure.dll" vertex="1">
+          <mxGeometry height="52" width="260" x="25" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="d-a6" parent="d-runtime" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=note;size=14;" value="Atm.Equipment.dll" vertex="1">
+          <mxGeometry height="52" width="260" x="310" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="d-config" parent="d-atm" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=note;size=14;" value="appsettings.json" vertex="1">
+          <mxGeometry height="52" width="260" x="195" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="d-hw" parent="1" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=cube;size=14;direction=south;darkOpacity=0;darkOpacity2=0;align=left;verticalAlign=top;spacingTop=8;spacingLeft=10;fontStyle=1;" value="«device»&lt;br&gt;&lt;b&gt;Контроллер оборудования&lt;/b&gt;" vertex="1">
+          <mxGeometry height="430" width="300" x="787" y="87" as="geometry" />
+        </mxCell>
+        <mxCell id="d-hwsdk" parent="d-hw" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=cube;size=14;direction=south;darkOpacity=0;darkOpacity2=0;align=left;verticalAlign=top;spacingTop=8;spacingLeft=10;fontStyle=1;" value="«executionEnvironment»&lt;br&gt;&lt;b&gt;Vendor Hardware Runtime&lt;/b&gt;" vertex="1">
+          <mxGeometry height="320" width="250" x="25" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="d-sdk" parent="d-hwsdk" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=note;size=14;" value="HardwareSDK.dll" vertex="1">
+          <mxGeometry height="46" width="210" x="20" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="d-carddrv" parent="d-hwsdk" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=note;size=14;" value="CardReaderDriver" vertex="1">
+          <mxGeometry height="46" width="210" x="20" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="d-cashdrv" parent="d-hwsdk" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=note;size=14;" value="CashDispenserDriver" vertex="1">
+          <mxGeometry height="46" width="210" x="20" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="d-printdrv" parent="d-hwsdk" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=note;size=14;" value="ReceiptPrinterDriver" vertex="1">
+          <mxGeometry height="46" width="210" x="20" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="d-bank" parent="1" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=cube;size=14;direction=south;darkOpacity=0;darkOpacity2=0;align=left;verticalAlign=top;spacingTop=8;spacingLeft=10;fontStyle=1;" value="«device»&lt;br&gt;&lt;b&gt;Сервер банка&lt;/b&gt;" vertex="1">
+          <mxGeometry height="320" width="280" x="1140" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="d-bankapi" parent="d-bank" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=cube;size=14;direction=south;darkOpacity=0;darkOpacity2=0;align=left;verticalAlign=top;spacingTop=8;spacingLeft=10;fontStyle=1;" value="«executionEnvironment»&lt;br&gt;&lt;b&gt;Bank API Runtime&lt;/b&gt;" vertex="1">
+          <mxGeometry height="190" width="230" x="25" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="d-bankart" parent="d-bankapi" style="html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;fillColor=#ffffff;align=center;verticalAlign=middle;shape=note;size=14;" value="BankSystem.Api.dll" vertex="1">
+          <mxGeometry height="56" width="190" x="20" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="d-link1" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=none;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;entryX=0.531;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="d-hw" value="">
+          <mxGeometry relative="1" x="-0.2668" as="geometry">
+            <mxPoint x="670" y="315" as="sourcePoint" />
+            <mxPoint x="755" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d-link1-label" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=16;spacing=0;align=center;verticalAlign=middle;" value="«USB / Serial»" vertex="1">
+          <mxGeometry height="24" width="105" x="677" y="283" as="geometry" />
+        </mxCell>
+        <mxCell id="d-m11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=16;spacing=0;align=center;verticalAlign=middle;" value="1" vertex="1">
+          <mxGeometry height="22" width="20" x="674" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="d-m12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=16;spacing=0;align=center;verticalAlign=middle;" value="1" vertex="1">
+          <mxGeometry height="22" width="20" x="762" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="d-link2" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=none;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1100" y="560" />
+              <mxPoint x="1100" y="300" />
+            </Array>
+            <mxPoint x="670" y="560" as="sourcePoint" />
+            <mxPoint x="1140" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d-link2-label" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=16;spacing=0;align=center;verticalAlign=middle;" value="«HTTPS/TLS»" vertex="1">
+          <mxGeometry height="24" width="115" x="910" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="d-m21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=16;spacing=0;align=center;verticalAlign=middle;" value="1..*" vertex="1">
+          <mxGeometry height="22" width="42" x="674" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="d-m22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=16;spacing=0;align=center;verticalAlign=middle;" value="1" vertex="1">
+          <mxGeometry height="22" width="20" x="1115" y="307" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
