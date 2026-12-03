@@ -1,0 +1,187 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="WymvwGxIQurTUbohuOhZ">
+    <mxGraphModel dx="1248" dy="1060" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="291" pageHeight="413" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="init_node" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="588" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="st_draft" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=4;fontSize=12;" value="&lt;b&gt;Черновик&lt;/b&gt;&lt;hr style=&quot;margin:4px 0;border-top:1px solid #000000;&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;entry / инициализироватьФорму()&lt;br&gt;exit / сохранитьВведённыеПоля()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="270" x="465" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="st_review" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=4;fontSize=12;" value="&lt;b&gt;На проверке&lt;/b&gt;&lt;hr style=&quot;margin:4px 0;border-top:1px solid #000000;&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;entry / запуститьПроверкуДанных()&lt;br&gt;do / сверкаСБазойСтудентов()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="270" x="465" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="ch_review" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="585" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="st_clarify" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=4;fontSize=12;" value="&lt;b&gt;Требует уточнения&lt;/b&gt;&lt;hr style=&quot;margin:4px 0;border-top:1px solid #000000;&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;entry / уведомитьСтудента()&lt;br&gt;do / ожиданиеИсправлений()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="240" x="30" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="st_cancelled" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=4;fontSize=12;" value="&lt;b&gt;Аннулирована&lt;/b&gt;&lt;hr style=&quot;margin:4px 0;border-top:1px solid #000000;&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;entry / закрытьЗаявку()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="240" x="30" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="end_cancel" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="136" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="st_rejected" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=4;fontSize=12;" value="&lt;b&gt;Отклонена&lt;/b&gt;&lt;hr style=&quot;margin:4px 0;border-top:1px solid #000000;&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;entry / сформироватьОтказ()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="250" x="910" y="349" as="geometry" />
+        </mxCell>
+        <mxCell id="end_reject" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="1021" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="st_signing" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=4;fontSize=12;" value="&lt;b&gt;На подписании ЭЦП&lt;/b&gt;&lt;hr style=&quot;margin:4px 0;border-top:1px solid #000000;&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;entry / передатьВСервисЭЦП()&lt;br&gt;do / ожиданиеПодписиДекана()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="270" x="465" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="ch_sign" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="585" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="st_ready" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=4;fontSize=12;" value="&lt;b&gt;Сформирована (Готова)&lt;/b&gt;&lt;hr style=&quot;margin:4px 0;border-top:1px solid #000000;&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;entry / сгенерироватьPDFсЭЦП()&lt;br&gt;do / доступнаВЛичномКабинете()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="76" width="290" x="455" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="end_ready" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="586" y="865" as="geometry" />
+        </mxCell>
+        <mxCell id="t_init" edge="1" parent="1" source="init_node" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="st_draft">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_init" connectable="0" parent="t_init" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="нажатьЗаказатьСправку / создатьЗаявку()" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="125" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_submit" edge="1" parent="1" source="st_draft" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="st_review">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_submit" connectable="0" parent="t_submit" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="податьЗаявку [данные заполнены] / присвоитьНомер()" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="155" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_draft_cancel" edge="1" parent="1" source="st_draft" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="st_cancelled">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="126" />
+              <mxPoint x="360" y="196" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lt_draft_cancel" connectable="0" parent="t_draft_cancel" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="отменитьСтудентом" vertex="1">
+          <mxGeometry relative="1" x="-0.55" as="geometry">
+            <mxPoint x="-15" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_rev_ch" edge="1" parent="1" source="st_review" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="ch_review">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_rev_ch" connectable="0" parent="t_rev_ch" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="проверкаЗавершена" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="65" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_to_clarify" edge="1" parent="1" source="ch_review" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="st_clarify">
+          <mxGeometry relative="1" x="0.0349" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_to_clarify" connectable="0" parent="t_to_clarify" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[нужны уточнения] /&#xa;запроситьПравки()" vertex="1">
+          <mxGeometry relative="1" x="0.0857" as="geometry">
+            <mxPoint y="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_clarify_back" edge="1" parent="1" source="st_clarify" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=1;exitY=0.25;entryX=0;entryY=0.5;" target="st_review">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="355" y="362" />
+              <mxPoint x="355" y="266" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lt_clarify_back" connectable="0" parent="t_clarify_back" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="отправитьПравки /&#xa;обновитьЗаявку()" vertex="1">
+          <mxGeometry relative="1" x="0.35" as="geometry">
+            <mxPoint x="-5" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_clarify_cancel" edge="1" parent="1" source="st_clarify" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="st_cancelled">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_clarify_cancel" connectable="0" parent="t_clarify_cancel" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="таймаут [7 дней] /&#xa;аннулировать()" vertex="1">
+          <mxGeometry relative="1" x="-0.05" as="geometry">
+            <mxPoint x="-58" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_to_reject" edge="1" parent="1" source="ch_review" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="st_rejected">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_to_reject" connectable="0" parent="t_to_reject" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[студент отчислен] /&#xa;указатьПричинуОтказа()" vertex="1">
+          <mxGeometry relative="1" x="0.05" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_to_sign" edge="1" parent="1" source="ch_review" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="st_signing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_to_sign" connectable="0" parent="t_to_sign" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[статус подтверждён] / сформироватьШаблон&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;()&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="140" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_sign_ch" edge="1" parent="1" source="st_signing" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="ch_sign">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_sign_ch" connectable="0" parent="t_sign_ch" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="ответСервисаЭЦП" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="62" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_sign_back" edge="1" parent="1" source="ch_sign" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="st_review">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="835" y="625" />
+              <mxPoint x="835" y="266" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lt_sign_back" connectable="0" parent="t_sign_back" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[ошибка ЭЦП или отзыв] /&#xa;вернутьНаПроверку()" vertex="1">
+          <mxGeometry relative="1" x="-0.58" as="geometry">
+            <mxPoint x="5" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_to_ready" edge="1" parent="1" source="ch_sign" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="st_ready">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_to_ready" connectable="0" parent="t_to_ready" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[документ подписан] / прикрепитьЭЦП()" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="125" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_reissue" edge="1" parent="1" source="st_ready" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="st_signing">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="753" />
+              <mxPoint x="360" y="511" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lt_reissue" connectable="0" parent="t_reissue" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="запросПеревыпуска [30 дн. истекли] /&#xa;обновитьДатуСправки()" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-115" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_end_cancel" edge="1" parent="1" source="st_cancelled" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="end_cancel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t_end_reject" edge="1" parent="1" source="st_rejected" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="end_reject">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t_end_ready" edge="1" parent="1" source="st_ready" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="end_ready">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_end_ready" connectable="0" parent="t_end_ready" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="истёкСрокХранения [90 дн.]" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="85" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

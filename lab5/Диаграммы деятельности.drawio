@@ -1,0 +1,679 @@
+<mxfile host="app.diagrams.net" pages="3">
+  <diagram name="Страница-1" id="fKSWyVHV3eVmm47Z-ODq">
+    <mxGraphModel dx="1502" dy="1242" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="291" pageHeight="413" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pool" parent="1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=0;horizontalStack=1;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1100" width="1060" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_client" parent="pool" style="swimlane;html=1;startSize=36;horizontal=1;fontStyle=1;fontSize=14;strokeColor=#000000;strokeWidth=1.5;fillColor=#f8f9fa;" value="Клиент" vertex="1">
+          <mxGeometry height="1100" width="300" as="geometry" />
+        </mxCell>
+        <mxCell id="start_node" parent="lane_client" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="138" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="act_insert_card" parent="lane_client" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Вставить карту" vertex="1">
+          <mxGeometry height="44" width="150" x="75" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="act_enter_pin" parent="lane_client" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Ввести PIN-код" vertex="1">
+          <mxGeometry height="44" width="150" x="75" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="act_enter_amount" parent="lane_client" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Ввести сумму снятия" vertex="1">
+          <mxGeometry height="44" width="150" x="75" y="318" as="geometry" />
+        </mxCell>
+        <mxCell id="act_take_card" parent="lane_client" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Забрать карту" vertex="1">
+          <mxGeometry height="44" width="150" x="75" y="995" as="geometry" />
+        </mxCell>
+        <mxCell id="end_node" parent="lane_client" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="136" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="lane_client" source="start_node" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_insert_card">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="lane_client" source="act_take_card" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="end_node">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_atm" parent="pool" style="swimlane;html=1;startSize=36;horizontal=1;fontStyle=1;fontSize=14;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;" value="Банкомат (ATM System)" vertex="1">
+          <mxGeometry height="1100" width="460" x="300" as="geometry" />
+        </mxCell>
+        <mxCell id="obj_card" parent="lane_atm" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="карта :BankCard" vertex="1">
+          <mxGeometry height="34" width="115" x="25" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="act_read_card" parent="lane_atm" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Считать данные карты" vertex="1">
+          <mxGeometry height="44" width="170" x="185" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="merge_pin" parent="lane_atm" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="255" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="act_check_cash" parent="lane_atm" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Проверить наличие купюр" vertex="1">
+          <mxGeometry height="44" width="190" x="175" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="dec_cash" parent="lane_atm" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="255" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="fork_bar" parent="lane_atm" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="240" x="140" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="act_dispense" parent="lane_atm" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Выдать наличные" vertex="1">
+          <mxGeometry height="44" width="140" x="105" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="obj_money" parent="lane_atm" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="наличные :Money" vertex="1">
+          <mxGeometry height="34" width="120" x="115" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="act_journal" parent="lane_atm" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Записать в&#xa;TransactionJournal" vertex="1">
+          <mxGeometry height="44" width="155" x="275" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="dec_receipt" parent="lane_atm" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="337" y="732" as="geometry" />
+        </mxCell>
+        <mxCell id="act_receipt" parent="lane_atm" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Напечатать чек" vertex="1">
+          <mxGeometry height="40" width="140" x="282" y="795" as="geometry" />
+        </mxCell>
+        <mxCell id="merge_receipt" parent="lane_atm" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="337" y="855" as="geometry" />
+        </mxCell>
+        <mxCell id="join_bar" parent="lane_atm" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="240" x="140" y="905" as="geometry" />
+        </mxCell>
+        <mxCell id="merge_end" parent="lane_atm" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="245" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="act_return_card" parent="lane_atm" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Вернуть карту" vertex="1">
+          <mxGeometry height="44" width="160" x="180" y="995" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="lane_atm" source="obj_card" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_read_card">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="lane_atm" source="act_read_card" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="merge_pin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="lane_atm" source="act_check_cash" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="dec_cash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11_no" edge="1" parent="lane_atm" source="dec_cash" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="merge_end">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="30" y="495" />
+              <mxPoint x="30" y="955" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l11_no" connectable="0" parent="e11_no" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[купюр недостаточно]" vertex="1">
+          <mxGeometry relative="1" x="-0.75" as="geometry">
+            <mxPoint x="-15" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14_left" edge="1" parent="lane_atm" source="fork_bar" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.145;exitY=1;entryX=0.5;entryY=0;" target="act_dispense">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14_right" edge="1" parent="lane_atm" source="fork_bar" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.885;exitY=1;entryX=0.5;entryY=0;" target="act_journal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15_money" edge="1" parent="lane_atm" source="act_dispense" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="obj_money">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15_join" edge="1" parent="lane_atm" source="obj_money" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.145;entryY=0;" target="join_bar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16_dec" edge="1" parent="lane_atm" source="act_journal" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="dec_receipt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16_yes" edge="1" parent="lane_atm" source="dec_receipt" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_receipt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l16_yes" connectable="0" parent="e16_yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[чек нужен]" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="-38" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16_no" edge="1" parent="lane_atm" source="dec_receipt" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="merge_receipt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="747" />
+              <mxPoint x="440" y="870" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l16_no" connectable="0" parent="e16_no" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[чек не нужен]" vertex="1">
+          <mxGeometry relative="1" x="-0.45" as="geometry">
+            <mxPoint x="-32" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16_m" edge="1" parent="lane_atm" source="act_receipt" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="merge_receipt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16_join" edge="1" parent="lane_atm" source="merge_receipt" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.885;entryY=0;" target="join_bar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="lane_atm" source="join_bar" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="merge_end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="lane_atm" source="merge_end" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_return_card">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_bank" parent="pool" style="swimlane;html=1;startSize=36;horizontal=1;fontStyle=1;fontSize=14;strokeColor=#000000;strokeWidth=1.5;fillColor=#f8f9fa;" value="Банковская система (BankSystem)" vertex="1">
+          <mxGeometry height="1100" width="300" x="760" as="geometry" />
+        </mxCell>
+        <mxCell id="act_check_pin" parent="lane_bank" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Проверить PIN-код" vertex="1">
+          <mxGeometry height="44" width="170" x="65" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="dec_pin" parent="lane_bank" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="135" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="act_block_card" parent="lane_bank" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Заблокировать карту" vertex="1">
+          <mxGeometry height="44" width="170" x="65" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="act_debit" parent="lane_bank" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Проверить баланс и&#xa;списать средства" vertex="1">
+          <mxGeometry height="48" width="180" x="60" y="471" as="geometry" />
+        </mxCell>
+        <mxCell id="dec_balance" parent="lane_bank" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="135" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="lane_bank" source="act_check_pin" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="dec_pin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8_block" edge="1" parent="lane_bank" source="dec_pin" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_block_card">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l8_block" connectable="0" parent="e8_block" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[попытки исчерпаны]" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="62" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="lane_bank" source="act_debit" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="dec_balance">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="pool" source="act_insert_card" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="obj_card">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="pool" source="merge_pin" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_enter_pin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="pool" source="act_enter_pin" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="act_check_pin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="150" y="272" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8_retry" edge="1" parent="pool" source="dec_pin" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="merge_pin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="340" />
+              <mxPoint x="1030" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l8_retry" connectable="0" parent="e8_retry" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[неверный PIN /&#xa;попыток &lt; 3]" vertex="1">
+          <mxGeometry relative="1" x="-0.15" as="geometry">
+            <mxPoint x="-55" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_block_end" edge="1" parent="pool" source="act_block_card" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="merge_end">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="427" />
+              <mxPoint x="1040" y="955" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8_ok" edge="1" parent="pool" source="dec_pin" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="act_enter_amount">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l8_ok" connectable="0" parent="e8_ok" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[PIN верный]" vertex="1">
+          <mxGeometry relative="1" x="-0.55" as="geometry">
+            <mxPoint y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="pool" source="act_enter_amount" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="act_check_cash">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="150" y="427" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11_yes" edge="1" parent="pool" source="dec_cash" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="act_debit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l11_yes" connectable="0" parent="e11_yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[купюр достаточно]" vertex="1">
+          <mxGeometry relative="1" x="-0.25" as="geometry">
+            <mxPoint y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13_no" edge="1" parent="pool" source="dec_balance" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="merge_end">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="355" y="570" />
+              <mxPoint x="355" y="955" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l13_no" connectable="0" parent="e13_no" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[недостаточно средств]" vertex="1">
+          <mxGeometry relative="1" x="-0.65" as="geometry">
+            <mxPoint x="-20" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13_yes" edge="1" parent="pool" source="dec_balance" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="fork_bar">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="910" y="605" />
+              <mxPoint x="560" y="605" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l13_yes" connectable="0" parent="e13_yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[операция одобрена]" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="pool" source="act_return_card" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_take_card">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="MrSN-qSwKoshu4EaXp6O" name="Страница-2">
+    <mxGraphModel dx="1243" dy="1028" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="291" pageHeight="413" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="428" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="act_auth" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Вставить карту и выполнить&#xa;авторизацию по PIN-коду" vertex="1">
+          <mxGeometry height="46" width="230" x="325" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="dec_auth" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="425" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="act_insert_cash" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Открыть купюроприёмник&#xa;и внести наличные" vertex="1">
+          <mxGeometry height="46" width="210" x="335" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="obj_cash" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="купюры :Money" vertex="1">
+          <mxGeometry height="32" width="120" x="380" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="act_recognize" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Проверить подлинность и&#xa;пересчитать купюры" vertex="1">
+          <mxGeometry height="46" width="210" x="335" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="dec_cash" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="425" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="act_reject_cash" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Вернуть непринятые&#xa;купюры клиенту" vertex="1">
+          <mxGeometry height="46" width="180" x="640" y="392" as="geometry" />
+        </mxCell>
+        <mxCell id="act_confirm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Отобразить сумму на экране&#xa;и запросить подтверждение" vertex="1">
+          <mxGeometry height="46" width="220" x="330" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="dec_confirm" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="425" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="act_return_cash" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Вернуть пачку купюр&#xa;клиенту" vertex="1">
+          <mxGeometry height="46" width="170" x="120" y="527" as="geometry" />
+        </mxCell>
+        <mxCell id="fork_bar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="340" x="270" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="act_cassette" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Уложить купюры в кассету" vertex="1">
+          <mxGeometry height="44" width="180" x="230" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="act_journal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Записать операцию в&#xa;TransactionJournal" vertex="1">
+          <mxGeometry height="46" width="180" x="230" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="obj_tx" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="транзакция :Transaction" vertex="1">
+          <mxGeometry height="34" width="160" x="480" y="638" as="geometry" />
+        </mxCell>
+        <mxCell id="act_bank_credit" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Отправить запрос в BankSystem&#xa;и пополнить BankAccount" vertex="1">
+          <mxGeometry height="50" width="210" x="455" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="join_bar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="340" x="270" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="dec_receipt" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="425" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="act_receipt" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Напечатать чек" vertex="1">
+          <mxGeometry height="42" width="150" x="365" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="merge_receipt" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="425" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="merge_abort" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="190" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="merge_exit" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="425" y="1005" as="geometry" />
+        </mxCell>
+        <mxCell id="act_return_card" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Вернуть карту клиенту" vertex="1">
+          <mxGeometry height="44" width="170" x="355" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="end_node" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="426" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="act_auth" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="dec_auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3_no" edge="1" parent="1" source="dec_auth" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="merge_abort">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="155" />
+              <mxPoint x="70" y="965" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l3_no" connectable="0" parent="e3_no" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[ошибка авторизации]" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint x="-35" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3_yes" edge="1" parent="1" source="dec_auth" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_insert_cash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l3_yes" connectable="0" parent="e3_yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[авторизация успешна]" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="72" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="act_insert_cash" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="obj_cash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="obj_cash" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_recognize">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="act_recognize" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="dec_cash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7_no" edge="1" parent="1" source="dec_cash" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="act_reject_cash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l7_no" connectable="0" parent="e7_no" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[купюры не распознаны]" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7_reject_end" edge="1" parent="1" source="act_reject_cash" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="merge_exit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="1020" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7_yes" edge="1" parent="1" source="dec_cash" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_confirm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l7_yes" connectable="0" parent="e7_yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[купюры распознаны]" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="68" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="act_confirm" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="dec_confirm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9_no" edge="1" parent="1" source="dec_confirm" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="act_return_cash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l9_no" connectable="0" parent="e9_no" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[клиент отменил]" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9_abort" edge="1" parent="1" source="act_return_cash" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="merge_abort">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9_yes" edge="1" parent="1" source="dec_confirm" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="fork_bar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l9_yes" connectable="0" parent="e9_yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[подтверждено]" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="52" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10_left" edge="1" parent="1" source="fork_bar" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.147;exitY=1;entryX=0.5;entryY=0;" target="act_cassette">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10_right" edge="1" parent="1" source="fork_bar" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.853;exitY=1;entryX=0.5;entryY=0;" target="obj_tx">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11_l" edge="1" parent="1" source="act_cassette" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_journal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11_join" edge="1" parent="1" source="act_journal" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.147;entryY=0;" target="join_bar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12_r" edge="1" parent="1" source="obj_tx" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_bank_credit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12_join" edge="1" parent="1" source="act_bank_credit" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.853;entryY=0;" target="join_bar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="join_bar" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="dec_receipt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14_yes" edge="1" parent="1" source="dec_receipt" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_receipt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l14_yes" connectable="0" parent="e14_yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[чек нужен]" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="-40" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14_no" edge="1" parent="1" source="dec_receipt" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="merge_receipt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="840" />
+              <mxPoint x="580" y="965" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l14_no" connectable="0" parent="e14_no" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[чек не нужен]" vertex="1">
+          <mxGeometry relative="1" x="-0.5" as="geometry">
+            <mxPoint x="-15" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14_m" edge="1" parent="1" source="act_receipt" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="merge_receipt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15_main" edge="1" parent="1" source="merge_receipt" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="merge_exit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15_abort" edge="1" parent="1" source="merge_abort" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitDx=0;exitDy=0;" target="merge_exit">
+          <mxGeometry relative="1" x="-0.1154" as="geometry">
+            <Array as="points">
+              <mxPoint x="205" y="1020" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="merge_exit" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_return_card">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="act_return_card" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="end_node">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="7A0TNcS8vcMwgchCCJnt" name="Страница-3">
+    <mxGraphModel dx="961" dy="795" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="291" pageHeight="413" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="438" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="act_auth" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Вставить карту и выполнить&#xa;авторизацию по PIN-коду" vertex="1">
+          <mxGeometry height="46" width="230" x="335" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="dec_auth" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="435" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="act_select" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Выбрать категорию «Интернет»&#xa;и провайдера" vertex="1">
+          <mxGeometry height="46" width="230" x="335" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="act_input" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Ввести номер лицевого счёта&#xa;и сумму платежа" vertex="1">
+          <mxGeometry height="46" width="230" x="335" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="obj_tx" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="платёж :Transaction" vertex="1">
+          <mxGeometry height="32" width="160" x="370" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="act_check" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Проверить реквизиты абонента&#xa;и баланс счёта" vertex="1">
+          <mxGeometry height="46" width="240" x="330" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="dec_check" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="435" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="act_error" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Отобразить сообщение&#xa;об ошибке платежа" vertex="1">
+          <mxGeometry height="46" width="180" x="680" y="462" as="geometry" />
+        </mxCell>
+        <mxCell id="act_debit" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Списать средства со счёта&#xa;(BankAccount)" vertex="1">
+          <mxGeometry height="46" width="220" x="340" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="fork_bar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="440" x="230" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="act_provider" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Передать платёж&#xa;провайдеру интернета" vertex="1">
+          <mxGeometry height="46" width="190" x="195" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="act_journal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Записать операцию в&#xa;TransactionJournal" vertex="1">
+          <mxGeometry height="46" width="190" x="195" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="dec_receipt" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="565" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="act_receipt" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Напечатать чек" vertex="1">
+          <mxGeometry height="42" width="150" x="505" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="merge_receipt" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="565" y="775" as="geometry" />
+        </mxCell>
+        <mxCell id="join_bar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="440" x="230" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="merge_exit" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="435" y="875" as="geometry" />
+        </mxCell>
+        <mxCell id="act_return_card" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;strokeColor=#000000;strokeWidth=1.4;fillColor=#ffffff;fontSize=12;" value="Вернуть карту клиенту" vertex="1">
+          <mxGeometry height="44" width="170" x="365" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="end_node" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="436" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="act_auth" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="dec_auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3_no" edge="1" parent="1" source="dec_auth" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="merge_exit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="90" y="155" />
+              <mxPoint x="90" y="890" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l3_no" connectable="0" parent="e3_no" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[ошибка авторизации]" vertex="1">
+          <mxGeometry relative="1" x="-0.82" as="geometry">
+            <mxPoint x="-20" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3_yes" edge="1" parent="1" source="dec_auth" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_select">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l3_yes" connectable="0" parent="e3_yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[авторизация успешна]" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="72" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="act_select" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_input">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="act_input" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="obj_tx">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="obj_tx" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_check">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="act_check" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="dec_check">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8_no" edge="1" parent="1" source="dec_check" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="act_error">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l8_no" connectable="0" parent="e8_no" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[неверные данные /&#xa;нет средств]" vertex="1">
+          <mxGeometry relative="1" x="-0.05" as="geometry">
+            <mxPoint y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8_err_exit" edge="1" parent="1" source="act_error" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="merge_exit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="890" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8_yes" edge="1" parent="1" source="dec_check" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_debit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l8_yes" connectable="0" parent="e8_yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[проверка пройдена]" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="65" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="act_debit" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="fork_bar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10_left" edge="1" parent="1" source="fork_bar" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.136;exitY=1;entryX=0.5;entryY=0;" target="act_provider">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10_right" edge="1" parent="1" source="fork_bar" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.795;exitY=1;entryX=0.5;entryY=0;" target="dec_receipt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11_l" edge="1" parent="1" source="act_provider" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_journal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11_join" edge="1" parent="1" source="act_journal" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.136;entryY=0;" target="join_bar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12_yes" edge="1" parent="1" source="dec_receipt" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_receipt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l12_yes" connectable="0" parent="e12_yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[чек нужен]" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="-38" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12_no" edge="1" parent="1" source="dec_receipt" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="merge_receipt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="660" />
+              <mxPoint x="710" y="790" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l12_no" connectable="0" parent="e12_no" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[чек не нужен]" vertex="1">
+          <mxGeometry relative="1" x="-0.45" as="geometry">
+            <mxPoint x="-15" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12_m" edge="1" parent="1" source="act_receipt" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="merge_receipt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12_join" edge="1" parent="1" source="merge_receipt" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.795;entryY=0;" target="join_bar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="join_bar" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="merge_exit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="merge_exit" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="act_return_card">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="act_return_card" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="end_node">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

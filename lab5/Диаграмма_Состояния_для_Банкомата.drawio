@@ -1,0 +1,146 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="E_Yq84wPoEN8Lc7SCYiS">
+    <mxGraphModel dx="1243" dy="1059" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="291" pageHeight="413" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="init_state" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="488" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="st_created" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=4;fontSize=12;fontStyle=0" value="&lt;b&gt;Создана&lt;/b&gt;&lt;hr style=&quot;margin:4px 0;border-top:1px solid #000000;&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;entry / инициализироватьРеквизиты()&lt;br&gt;exit / зафиксироватьВремяСоздания()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="260" x="370" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="st_validating" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=4;fontSize=12;" value="&lt;b&gt;На проверке&lt;/b&gt;&lt;hr style=&quot;margin:4px 0;border-top:1px solid #000000;&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;entry / отправитьЗапросВBankSystem()&lt;br&gt;do / ожиданиеОтветаБанка()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="260" x="370" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="ch_check" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="485" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="st_approved" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=4;fontSize=12;" value="&lt;b&gt;Одобрена&lt;/b&gt;&lt;hr style=&quot;margin:4px 0;border-top:1px solid #000000;&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;entry / зарезервироватьСредства()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="260" x="370" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="st_dispensing" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=4;fontSize=12;" value="&lt;b&gt;Выдача наличных&lt;/b&gt;&lt;hr style=&quot;margin:4px 0;border-top:1px solid #000000;&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;entry / запуститьДиспенсер()&lt;br&gt;do / контрольВыдачиКупюр()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="260" x="370" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="ch_dispense" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="485" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="st_completed" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=4;fontSize=12;" value="&lt;b&gt;Завершена&lt;/b&gt;&lt;hr style=&quot;margin:4px 0;border-top:1px solid #000000;&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;entry / записатьВTransactionJournal()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="260" x="370" y="805" as="geometry" />
+        </mxCell>
+        <mxCell id="st_cancelled" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=4;fontSize=12;" value="&lt;b&gt;Отменена&lt;/b&gt;&lt;hr style=&quot;margin:4px 0;border-top:1px solid #000000;&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;entry / освободитьРесурсы()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="230" x="30" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="st_rejected" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=4;fontSize=12;" value="&lt;b&gt;Отклонена&lt;/b&gt;&lt;hr style=&quot;margin:4px 0;border-top:1px solid #000000;&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:8px;font-size:11px;&quot;&gt;entry / зафиксироватьПричинуОтказа()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="250" x="830" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="end_ok" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="486" y="905" as="geometry" />
+        </mxCell>
+        <mxCell id="end_cancel" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="285" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="end_reject" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="941" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="t_init" edge="1" parent="1" source="init_state" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="st_created">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_init" connectable="0" parent="t_init" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="инициацияОперации / создатьTransaction()" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="125" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_to_val" edge="1" parent="1" source="st_created" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="st_validating">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_to_val" connectable="0" parent="t_to_val" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="подтверждениеВвода [сумма &gt; 0]" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="95" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_cancel_early" edge="1" parent="1" source="st_created" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=0.5;entryY=0;" target="st_cancelled">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="145" y="131" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lt_cancel_early" connectable="0" parent="t_cancel_early" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="отменаКлиентом /&#xa;прерватьСессию()" vertex="1">
+          <mxGeometry relative="1" x="0.1" as="geometry">
+            <mxPoint x="-55" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_val_ch" edge="1" parent="1" source="st_validating" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="ch_check">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_val_ch" connectable="0" parent="t_val_ch" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="полученОтветБанка" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="65" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_reject" edge="1" parent="1" source="ch_check" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="st_rejected">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_reject" connectable="0" parent="t_reject" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[отказ банка или нет купюр] /&#xa;сформироватьКодОшибки()" vertex="1">
+          <mxGeometry relative="1" x="-0.05" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_approve" edge="1" parent="1" source="ch_check" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="st_approved">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_approve" connectable="0" parent="t_approve" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[баланс и купюры подтверждены] / списатьСредства()" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="155" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_disp" edge="1" parent="1" source="st_approved" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="st_dispensing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_disp" connectable="0" parent="t_disp" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="запросВыдачи / вызватьIAtmEquipment()" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="120" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_disp_ch" edge="1" parent="1" source="st_dispensing" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="ch_dispense">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_disp_ch" connectable="0" parent="t_disp_ch" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="сигналОтДиспенсера" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="65" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_rollback" edge="1" parent="1" source="ch_dispense" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" target="st_cancelled">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="145" y="725" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lt_rollback" connectable="0" parent="t_rollback" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[сбой диспенсера] / выполнитьОткатСписания()" vertex="1">
+          <mxGeometry relative="1" x="-0.35" as="geometry">
+            <mxPoint x="-15" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_complete" edge="1" parent="1" source="ch_dispense" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="st_completed">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_complete" connectable="0" parent="t_complete" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;backgroundColor=#ffffff;" value="[купюры выданы] / подтвердитьОперацию()" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint x="130" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_end_ok" edge="1" parent="1" source="st_completed" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="end_ok">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t_end_cancel" edge="1" parent="1" source="st_cancelled" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="end_cancel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t_end_reject" edge="1" parent="1" source="st_rejected" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;" target="end_reject">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
